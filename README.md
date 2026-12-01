@@ -1649,6 +1649,7 @@
 - **M** [1062. Longest Repeating Substring](./cpp_solutions/1062.cpp)
 - **M** [1060. Missing Element in Sorted Array](./cpp_solutions/1060.cpp)
 - **H** [1095. Find in Mountain Array](./cpp_solutions/1095.cpp)
+- **M** [1201. Ugly Number III](./cpp_solutions/1201.cpp)
 - **H** [1231. Divide Chocolate](./cpp_solutions/1231.cpp)
 - **E** [1287. Element Appearing More Than 25% In Sorted Array](./cpp_solutions/1287.cpp)
 - **M** [1428. Leftmost Column with at Least a One](./cpp_solutions/1428.cpp)
