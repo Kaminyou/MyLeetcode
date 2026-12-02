@@ -864,6 +864,7 @@
 - **M** [990. Satisfiability of Equality Equations](./cpp_solutions/990.cpp)
 - **M** [1101. The Earliest Moment When Everyone Become Friends](./cpp_solutions/1101.cpp)
 - **M** [1061. Lexicographically Smallest Equivalent String](./cpp_solutions/1061.cpp)
+- **M** [1202. Smallest String With Swaps](./cpp_solutions/1202.cpp)
 - **M** [1258. Synonymous Sentences](./cpp_solutions/1258.cpp)
 - **M** [1319. Number of Operations to Make Network Connected](./cpp_solutions/1319.cpp)
 - **H** [1579. Remove Max Number of Edges to Keep Graph Fully Traversable](./cpp_solutions/1579.cpp)
