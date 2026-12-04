@@ -171,6 +171,7 @@
 - **E** [3783. Mirror Distance of an Integer](./cpp_solutions/3783.cpp)
 - **E** [3870. Count Commas in Range](./cpp_solutions/3870.cpp)
 - **E** [3875. Construct Uniform Parity Array I](./cpp_solutions/3875.cpp)
+- **E** [3884. First Matching Character From Both Ends](./cpp_solutions/3884.cpp)
 - **E** [3954. Sum of Compatible Numbers in Range I](./cpp_solutions/3954.cpp)
 - **E** [3959. Check Good Integer](./cpp_solutions/3959.cpp)
 - **E** [3982. Sum of Integers with Maximum Digit Range](./cpp_solutions/3982.cpp)
