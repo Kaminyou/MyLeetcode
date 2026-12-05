@@ -1953,7 +1953,7 @@
 - **H** [3444. Minimum Increments for Target Multiples in an Array](./cpp_solutions/3444.cpp)
 - **M** [3524. Find X Value of Array I](./cpp_solutions/3524.cpp)
 - **H** [3539. Find Sum of Array Product of Magical Sequences](./cpp_solutions/3539.cpp)
-- **H** [3651. Minimum Cost Path with Teleportations](./cpp_solutions/3561.cpp)
+- **H** [3651. Minimum Cost Path with Teleportations](./cpp_solutions/3651.cpp)
 - **H** [3562. Maximum Profit from Trading Stocks with Discounts](./cpp_solutions/3562.cpp)
 - **M** [3573. Best Time to Buy and Sell Stock V](./cpp_solutions/3573.cpp)
 - **H** [3661. Maximum Walls Destroyed by Robots](./cpp_solutions/3661.cpp)
