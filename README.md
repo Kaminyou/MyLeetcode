@@ -264,6 +264,7 @@
 - **E** [1768. Merge Strings Alternately](./cpp_solutions/1768.cpp)
 - **M** [1807. Evaluate the Bracket Pairs of a String](./cpp_solutions/1807.cpp)
 - **M** [1813. Sentence Similarity III](./cpp_solutions/1813.cpp)
+- **E** [1844. Replace All Digits with Characters](./cpp_solutions/1844.cpp)
 - **E** [1897. Redistribute Characters to Make All Strings Equal](./cpp_solutions/1897.cpp)
 - **E** [1903. Largest Odd Number in String](./cpp_solutions/1903.cpp)
 - **M** [1910. Remove All Occurrences of a Substring](./cpp_solutions/1910.cpp)
