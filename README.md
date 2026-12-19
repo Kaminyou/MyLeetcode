@@ -270,6 +270,7 @@
 - **M** [1910. Remove All Occurrences of a Substring](./cpp_solutions/1910.cpp)
 - **E** [1945. Sum of Digits of String After Convert](./cpp_solutions/1945.cpp)
 - **E** [1957. Delete Characters to Make Fancy String](./cpp_solutions/1957.cpp)
+- **E** [1961. Check If String Is a Prefix of Array](./cpp_solutions/1961.cpp)
 - **M** [1980. Find Unique Binary String](./cpp_solutions/1980.cpp)
 - **E** [2000. Reverse Prefix of Word](./cpp_solutions/2000.cpp)
 - **M** [2075. Decode the Slanted Ciphertext](./cpp_solutions/2075.cpp)
