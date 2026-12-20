@@ -1308,6 +1308,7 @@
 - **H** [1776. Car Fleet II](./cpp_solutions/1776.cpp)
 - **M** [1856. Maximum Subarray Min-Product](./cpp_solutions/1856.cpp)
 - **H** [1944. Number of Visible People in a Queue](./cpp_solutions/1944.cpp)
+- **M** [2104. Sum of Subarray Ranges](./cpp_solutions/2104.cpp)
 - **H** [2281. Sum of Total Strength of Wizards](./cpp_solutions/2281.cpp)
 - **M** [2289. Steps to Make Array Non-decreasing](./cpp_solutions/2289.cpp)
 - **H** [2334. Subarray With Elements Greater Than Varying Threshold](./cpp_solutions/2334.cpp)
