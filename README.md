@@ -1247,6 +1247,7 @@
 - **M** [3514. Number of Unique XOR Triplets II](./cpp_solutions/3514.cpp)
 - **M** [3531. Count Covered Buildings](./cpp_solutions/3531.cpp)
 - **E** [3541. Find Most Frequent Vowel and Consonant](./cpp_solutions/3541.cpp)
+- **E** [3545. Minimum Deletions for At Most K Distinct Characters](./cpp_solutions/3545.cpp)
 - **H** [3548. Equal Sum Grid Partition II](./cpp_solutions/3548.cpp)
 - **M** [3583. Count Special Triplets](./cpp_solutions/3583.cpp)
 - **M** [3623. Count Number of Trapezoids I](./cpp_solutions/3623.cpp)
